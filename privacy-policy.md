@@ -3,7 +3,7 @@ layout: page
 title: Privacy Policy
 ---
 
-**Effective date: November 25, 2026**
+**Effective date: December 1, 2026**
 
 Runway is a cash-flow forecasting app. This policy is short because the honest answer to "what do you do with my data?" is: nothing. We never see it.
 
@@ -23,7 +23,7 @@ Nothing. We have nothing to collect because your financial data never comes to u
 
 ## Where your data lives
 
-All of your data is kept on your device. Everything Runway stores -- the database and the app's own small settings files, including the text of any reminders waiting to be shown -- is deliberately excluded from both Android's cloud backup and its phone-to-phone transfer, so none of it is copied into your Google account backup or carried to a new phone automatically. If you delete the app, the data is gone.
+All of your data is kept on your device. Everything Runway stores -- the database and the app's own small settings files, including the text of any reminders waiting to be shown -- is deliberately excluded from Android's cloud backup and, from version 1.0.3, from its phone-to-phone transfer, so none of it is copied into your Google account backup or carried to a new phone automatically. If you delete the app, the data is gone.
 
 Because of this, **the CSV export is your only backup**. Exports are created only when you choose to do so. You can export everything from Settings → Your data at any time. What you do with that file -- save it, share it, import it on another phone -- is entirely your choice and happens through your device's own share and file features, not through any service of ours.
 
@@ -35,7 +35,7 @@ Runway lets you optionally share a read-only snapshot of your runway with someon
 - **An ongoing, automatic share.** Pick a folder once, and choose to have Runway keep a snapshot file there updated automatically -- rewritten every time your data changes, with no further taps, until you turn it off in Settings → Share a snapshot. **If that folder is synced by a cloud service you use (Google Drive, for example), the updated file reaches that service automatically, every time it's rewritten.** Runway itself still doesn't connect to any cloud service to make this work (see below) -- but choosing a cloud-synced folder as your destination means your own cloud provider does, continuously, for as long as this is turned on. Turning it off stops future writes; it doesn't delete a copy already sitting in that folder.
 - **Encrypted before it ever leaves your device**, either way -- using a key exchanged once between your device and the recipient's, via a QR code you scan together. Runway has no way to read the file, and neither can anyone else without that key.
 - **No server, no account, and no cloud service of ours.** Runway does not operate, and does not connect to, any file-sharing or cloud storage service -- for either sharing method, the destination is always somewhere you chose yourself.
-- **What's included:** your current accounts, bills, income, and any What-If scenarios you've saved; your record of what's been marked paid or skipped, with the dates and amounts recorded (everything behind Cash Flow History, going back to when you started); and your safety buffer, currency symbol and overdue-hold setting. There's no selective or redacted option; a shared snapshot includes everything that feeds your own forecast.
+- **What's included:** your current accounts, bills, income, and any What-If scenarios you've saved; your record of what's been marked paid or skipped, with the dates and amounts recorded, including one-time adjustments and "Still waiting" or "Dismiss" choices, going back to when you started (monthly account balances are not included); and your safety buffer, currency symbol and overdue-hold setting. There's no selective or redacted option; a shared snapshot includes everything that feeds your own forecast.
 - **Revocable, going forward only.** You can re-pair at any time to stop future shares -- one-time or ongoing -- from being readable with an old key. Because there's no server, Runway can't reach into a device or a cloud folder that already has a copy and make it forget -- anything already shared stays viewable there as a frozen copy from that point on.
 
 This is the kind of feature the "What we will never do" section below promised to disclose before it shipped -- here it is.
@@ -51,6 +51,10 @@ If you turn on reminders (they are off by default), they are scheduled locally o
 - **Only when you tap "Unlock Premium" or "Restore purchase" (Settings → Premium):** Runway contacts Google Play Billing to process the purchase or check whether you've already bought it -- the same way any Google Play in-app purchase works. This never happens automatically or in the background; it only happens when you take that specific action, and no financial data of yours is part of it -- only your Google Play purchase record for this app.
 
 App installs and updates through Google Play are additionally covered by Google's own policies.
+
+## Phone permissions
+
+Android lists the permissions an app requests. Besides the camera (asked only when you scan a pairing code) and notifications (asked only when you switch a reminder on), Runway requests a few that Android grants without asking: internet and network state (used by the Google components described above), restart after reboot (so your reminders survive one), keeping the phone awake briefly (so a reminder or widget update can finish), and Google Play's billing permission (for Premium).
 
 ## What we will never do
 
